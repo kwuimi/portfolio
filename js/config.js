@@ -28,11 +28,11 @@ const SKILLS = [
    img : capture dans assets/projects/ (invert: true = image claire assombrie)
    art : illustration dessinée si pas d'image (web, mobile, data, bars, embedded, signal, game, dashboard, periodic) */
 const PROJECTS = [
-  { id: "pricewise",  cat: "ai",       featured: true,  course: "030899", tech: ["Python", "pandas", "scikit-learn", "Random Forest", "Matplotlib"], img: "assets/projects/pricewise.jpg", invert: true, link: "" },
-  { id: "parking",    cat: "embedded", featured: false, course: "030896", tech: ["Python", "Flask", "HC-SR04", "Servo", "Threads"], art: "embedded", link: "" },
-  { id: "ecommerce",  cat: "web",      featured: false, course: "030622", tech: ["Next.js", "React", "Django", "REST API"], art: "web", link: "" },
+  { id: "pricewise",  cat: "ai",       featured: true,  course: "030899", tech: ["Python", "pandas", "scikit-learn", "Random Forest", "Matplotlib"], img: "assets/projects/pricewise.jpg", invert: true, link: "https://github.com/kwuimi/pricewise-ai" },
+  { id: "parking",    cat: "embedded", featured: false, course: "030896", tech: ["Python", "Flask", "HC-SR04", "Servo", "Threads"], art: "embedded", link: "https://github.com/kwuimi/smart-parking" },
+  { id: "ecommerce",  cat: "web",      featured: false, course: "030622", tech: ["Next.js", "React", "Django", "REST API"], art: "web", link: "https://github.com/kwuimi/ecommerce-microservices" },
   { id: "bingo",      cat: "games",    featured: true,  course: "029982", tech: ["Godot", "GDScript"], img: "assets/projects/bingo.jpg", link: "" },
-  { id: "traffic",    cat: "software", featured: false, course: "025922", tech: ["Java", "Command", "Observer", "Iterator"], img: "assets/projects/traffic.jpg", invert: true, link: "" },
+  { id: "traffic",    cat: "software", featured: false, course: "025922", tech: ["Java", "Command", "Observer", "Iterator"], img: "assets/projects/traffic.jpg", invert: true, link: "https://github.com/kwuimi/urban-traffic-simulator" },
   { id: "rpg",        cat: "games",    featured: false, course: "025922", tech: ["Java", "State", "Command", "Observer"], art: "game", link: "" },
   { id: "lora",       cat: "embedded", featured: false, course: "030896", tech: ["C++", "PlatformIO", "LoRa", "Web server"], art: "signal", link: "" },
   { id: "incidents",  cat: "web",      featured: false, course: "025917", tech: ["PHP", "Laravel", "MySQL", "C#"], art: "dashboard", link: "" },

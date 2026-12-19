@@ -5,7 +5,7 @@
 const CONFIG = {
   // ⚠️ Remplace par tes vrais liens.
   email: "yannkwuimi@gmail.com",   // vide = bouton caché
-  linkedin: "https://www.linkedin.com/in/yann-leonce-kwuimi-dchoua-622434321/",
+  linkedin: "https://www.linkedin.com/in/yannkwuimi/",
   github: "https://github.com/kwuimi",
   phone: "+1 613-879-9170",      // vide = bouton caché
   defaultLang: "fr",

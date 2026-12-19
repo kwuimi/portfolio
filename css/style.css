@@ -313,3 +313,9 @@ html, body { overflow-x: clip; }
 }
 .has-spotlight .glow-card:hover::before { opacity: 1; }
 .has-spotlight .glow-card:hover { border-color: rgba(125, 211, 192, .35); }
+.footer__links { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+.footer__vercel { display: inline-flex; align-items: center; gap: 6px; }
+#phoneBtn { direction: ltr; }
+.footer__links { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+.footer__vercel { display: inline-flex; align-items: center; gap: 6px; }
+#phoneBtn { direction: ltr; }

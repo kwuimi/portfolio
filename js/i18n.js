@@ -72,7 +72,7 @@ const I18N = {
       sub: "Un stage, un emploi ou un projet freelance ? Je réponds rapidement.",
       email: "Écrivez-moi", loc: "Ottawa, Canada",
     },
-    footer: { made: "Conçu et développé par moi-même.", top: "Retour en haut ↑" },
+    footer: { made: "Conçu et développé par moi-même.", hosted: "Hébergé sur Vercel", top: "Retour en haut ↑" },
   },
 
   /* -------------------------------- ENGLISH -------------------------------- */
@@ -143,7 +143,7 @@ const I18N = {
       sub: "An internship, a job or a freelance project? I reply quickly.",
       email: "Email me", loc: "Ottawa, Canada",
     },
-    footer: { made: "Designed and built by me.", top: "Back to top ↑" },
+    footer: { made: "Designed and built by me.", hosted: "Hosted on Vercel", top: "Back to top ↑" },
   },
 
   /* -------------------------------- ESPAÑOL -------------------------------- */
@@ -214,7 +214,7 @@ const I18N = {
       sub: "¿Prácticas, empleo o un proyecto freelance? Respondo rápido.",
       email: "Escríbeme", loc: "Ottawa, Canadá",
     },
-    footer: { made: "Diseñado y desarrollado por mí.", top: "Volver arriba ↑" },
+    footer: { made: "Diseñado y desarrollado por mí.", hosted: "Alojado en Vercel", top: "Volver arriba ↑" },
   },
 
   /* ---------------------------- 中文（简体） ---------------------------- */
@@ -285,7 +285,7 @@ const I18N = {
       sub: "实习、工作机会或自由职业项目？我会尽快回复。",
       email: "给我发邮件", loc: "加拿大 · 渥太华",
     },
-    footer: { made: "由我本人设计与开发。", top: "返回顶部 ↑" },
+    footer: { made: "由我本人设计与开发。", hosted: "托管于 Vercel", top: "返回顶部 ↑" },
   },
 
   /* -------------------------------- العربية -------------------------------- */
@@ -356,6 +356,6 @@ const I18N = {
       sub: "تدريب عملي أو وظيفة أو مشروع عمل حر؟ أردّ بسرعة.",
       email: "راسلني", loc: "أوتاوا، كندا",
     },
-    footer: { made: "صمّمته وطوّرته بنفسي.", top: "العودة إلى الأعلى ↑" },
+    footer: { made: "صمّمته وطوّرته بنفسي.", hosted: "مستضاف على Vercel", top: "العودة إلى الأعلى ↑" },
   },
 };

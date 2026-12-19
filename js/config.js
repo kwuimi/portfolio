@@ -4,9 +4,10 @@
    ========================================================= */
 const CONFIG = {
   // ⚠️ Remplace par tes vrais liens.
-  email: "",             // ex. "contact@yannkwuimi.com" (vide = bouton caché)
-  linkedin: "",          // ex. "https://www.linkedin.com/in/ton-profil"
-  github: "",            // ex. "https://github.com/ton-pseudo"
+  email: "yannkwuimi@gmail.com",   // vide = bouton caché
+  linkedin: "https://www.linkedin.com/in/yann-leonce-kwuimi-dchoua-622434321/",
+  github: "https://github.com/kwuimi",
+  phone: "+1 613-879-9170",      // vide = bouton caché
   defaultLang: "fr",
 };
 

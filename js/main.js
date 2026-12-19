@@ -98,6 +98,11 @@
     if (CONFIG.linkedin) li.href = CONFIG.linkedin; else li.hidden = true;
     const gh = document.getElementById("githubBtn");
     if (CONFIG.github) gh.href = CONFIG.github; else gh.hidden = true;
+    const ph = document.getElementById("phoneBtn");
+    if (CONFIG.phone) { ph.href = "tel:" + CONFIG.phone.replace(/[^+\d]/g, ""); ph.textContent = "📞 " + CONFIG.phone; } else ph.hidden = true;
+    const fg = document.getElementById("footGithub"), fl = document.getElementById("footLinkedin");
+    if (CONFIG.github) fg.href = CONFIG.github; else fg.hidden = true;
+    if (CONFIG.linkedin) fl.href = CONFIG.linkedin; else fl.hidden = true;
   }
 
   /* Sélecteur de langue */

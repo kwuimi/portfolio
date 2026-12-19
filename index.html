@@ -186,6 +186,7 @@
           <a class="btn btn--primary" id="emailBtn" href="#" data-i18n="contact.email">Écrivez-moi</a>
           <a class="btn btn--ghost" id="linkedinBtn" href="#" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn btn--ghost" id="githubBtn" href="#" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn--ghost" id="phoneBtn" href="#"></a>
         </div>
         <p class="contact__loc">📍 <span data-i18n="contact.loc">Ottawa, Canada</span></p>
       </div>
@@ -195,7 +196,12 @@
   <footer class="footer">
     <div class="container footer__inner">
       <p>© <span id="year"></span> Yann Kwuimi. <span data-i18n="footer.made">Conçu et développé par moi-même.</span></p>
-      <a href="#top" data-i18n="footer.top">Retour en haut ↑</a>
+      <div class="footer__links">
+        <a id="footGithub" href="#" target="_blank" rel="noopener">GitHub</a>
+        <a id="footLinkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://vercel.com" target="_blank" rel="noopener" class="footer__vercel"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 23 21H1z" fill="currentColor"/></svg> <span data-i18n="footer.hosted">Hébergé sur Vercel</span></a>
+        <a href="#top" data-i18n="footer.top">Retour en haut ↑</a>
+      </div>
     </div>
   </footer>
 

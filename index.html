@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yann Kwuimi — Développeur logiciel, web & IA</title>
+  <meta name="description" content="Portfolio de Yann Kwuimi, étudiant en Technologie du génie informatique au Collège La Cité : développement web, mobile, embarqué et intelligence artificielle.">
+  <meta property="og:title" content="Yann Kwuimi — Développeur logiciel, web & IA">
+  <meta property="og:description" content="Web, mobile, systèmes embarqués et IA. Disponible pour stages et projets freelance.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0c10">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Yann Kwuimi">
+        <span class="brand__mark">YK</span>
+        <span class="brand__name">Yann Kwuimi</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navigation">
+        <a href="#about" data-i18n="nav.about">À propos</a>
+        <a href="#skills" data-i18n="nav.skills">Compétences</a>
+        <a href="#projects" data-i18n="nav.projects">Projets</a>
+        <a href="#journey" data-i18n="nav.journey">Parcours</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav__tools">
+        <div class="lang">
+          <button class="lang__btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+            <span id="langCurrent">FR</span>
+          </button>
+          <ul class="lang__menu" id="langMenu" role="listbox" hidden>
+            <li role="option" data-lang="fr">Français</li>
+            <li role="option" data-lang="en">English</li>
+            <li role="option" data-lang="es">Español</li>
+            <li role="option" data-lang="zh">中文</li>
+            <li role="option" data-lang="ar">العربية</li>
+          </ul>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ACCUEIL -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">Disponible pour stages et projets freelance</span></p>
+          <h1 data-i18n="hero.title">Je conçois des logiciels, des sites web et des solutions d'IA qui fonctionnent.</h1>
+          <p class="lead" data-i18n="hero.lead"></p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary" data-i18n="hero.cta1">Voir mes projets</a>
+            <a href="#contact" class="btn btn--ghost" data-i18n="hero.cta2">Travaillons ensemble</a>
+          </div>
+          <ul class="stats">
+            <li><strong>30+</strong><span data-i18n="hero.stat1">projets réalisés</span></li>
+            <li><strong>15+</strong><span data-i18n="hero.stat2">technologies</span></li>
+            <li><strong>2027</strong><span data-i18n="hero.stat3">fin du diplôme</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual reveal">
+          <!-- Remplace ce bloc par ta photo : <img src="assets/photo.jpg" alt="Yann Kwuimi"> -->
+          <div class="portrait">
+            <span class="portrait__initials">YK</span>
+          </div>
+          <div class="terminal" aria-hidden="true">
+            <div class="terminal__bar"><i></i><i></i><i></i></div>
+<pre><span class="c-k">const</span> yann = {
+  <span class="c-p">stack</span>: [<span class="c-s">"web"</span>, <span class="c-s">"mobile"</span>, <span class="c-s">"IA"</span>],
+  <span class="c-p">école</span>: <span class="c-s">"La Cité"</span>,
+  <span class="c-p">passion</span>: <span class="c-s">"♪ musique"</span>,
+};</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="reveal">
+          <p class="kicker">01</p>
+          <h2 data-i18n="about.title">À propos</h2>
+        </div>
+        <div class="about__body reveal">
+          <p data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+          <ul class="hobbies">
+            <li class="glow-card"><span class="hobby__icon">⚽</span><span data-i18n="about.h1">Football</span></li>
+            <li class="glow-card"><span class="hobby__icon">🎤</span><span data-i18n="about.h2">Musique et chant</span></li>
+            <li class="glow-card"><span class="hobby__icon">📚</span><span data-i18n="about.h3">Lecture</span></li>
+            <li class="glow-card"><span class="hobby__icon">🧠</span><span data-i18n="about.h4">Apprendre sans cesse</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">02</p>
+          <h2 data-i18n="skills.title">Compétences</h2>
+          <p class="section__sub" data-i18n="skills.sub"></p>
+        </div>
+        <div class="skills" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">03</p>
+          <h2 data-i18n="projects.title">Projets</h2>
+          <p class="section__sub" data-i18n="projects.sub"></p>
+        </div>
+        <div class="filters reveal" id="filters" role="tablist"></div>
+        <div class="projects" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- PARCOURS -->
+    <section class="section section--alt" id="journey">
+      <div class="container journey">
+        <div class="section__head reveal">
+          <p class="kicker">04</p>
+          <h2 data-i18n="journey.title">Parcours</h2>
+          <p class="section__sub" data-i18n="journey.sub"></p>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+
+        <div class="certs reveal">
+          <h3 data-i18n="certs.title">Certifications</h3>
+          <div class="certs__grid">
+            <article class="cert glow-card">
+              <p class="cert__org">IBM</p>
+              <p class="cert__name" data-i18n="certs.ibm"></p>
+              <span class="badge" data-i18n="certs.progress">En cours</span>
+            </article>
+            <article class="cert glow-card">
+              <p class="cert__org">Cisco</p>
+              <p class="cert__name" data-i18n="certs.cisco"></p>
+              <span class="badge" data-i18n="certs.progress">En cours</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">05</p>
+          <h2 data-i18n="services.title">Services freelance</h2>
+          <p class="section__sub" data-i18n="services.sub"></p>
+        </div>
+        <div class="services">
+          <article class="service glow-card reveal"><span class="service__n">01</span><h3 data-i18n="services.s1t"></h3><p data-i18n="services.s1d"></p></article>
+          <article class="service glow-card reveal"><span class="service__n">02</span><h3 data-i18n="services.s2t"></h3><p data-i18n="services.s2d"></p></article>
+          <article class="service glow-card reveal"><span class="service__n">03</span><h3 data-i18n="services.s3t"></h3><p data-i18n="services.s3d"></p></article>
+          <article class="service glow-card reveal"><span class="service__n">04</span><h3 data-i18n="services.s4t"></h3><p data-i18n="services.s4d"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--alt" id="contact">
+      <div class="container contact reveal">
+        <p class="kicker">06</p>
+        <h2 data-i18n="contact.title">Parlons de votre projet</h2>
+        <p class="section__sub" data-i18n="contact.sub"></p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" id="emailBtn" href="#" data-i18n="contact.email">Écrivez-moi</a>
+          <a class="btn btn--ghost" id="linkedinBtn" href="#" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost" id="githubBtn" href="#" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <p class="contact__loc">📍 <span data-i18n="contact.loc">Ottawa, Canada</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Yann Kwuimi. <span data-i18n="footer.made">Conçu et développé par moi-même.</span></p>
+      <a href="#top" data-i18n="footer.top">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

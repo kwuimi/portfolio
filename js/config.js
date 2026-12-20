@@ -31,7 +31,7 @@ const PROJECTS = [
   { id: "pricewise",  cat: "ai",       featured: true,  course: "030899", tech: ["Python", "pandas", "scikit-learn", "Random Forest", "Matplotlib"], img: "assets/projects/pricewise.jpg", invert: true, link: "https://github.com/kwuimi/pricewise-ai" },
   { id: "parking",    cat: "embedded", featured: false, course: "030896", tech: ["Python", "Flask", "HC-SR04", "Servo", "Threads"], art: "embedded", link: "https://github.com/kwuimi/smart-parking" },
   { id: "ecommerce",  cat: "web",      featured: false, course: "030622", tech: ["Next.js", "React", "Django", "REST API"], art: "web", link: "https://github.com/kwuimi/ecommerce-microservices" },
-  { id: "bingo",      cat: "games",    featured: true,  course: "029982", tech: ["Godot", "GDScript"], img: "assets/projects/bingo.jpg", link: "" },
+  { id: "bingo",      cat: "games",    featured: true,  course: "029982", tech: ["Godot", "GDScript"], img: "assets/projects/bingo.jpg", link: "https://github.com/GladysTonlio/Bingo-KeysofDestiny", play: "https://github.com/GladysTonlio/Bingo-KeysofDestiny/releases/latest" },
   { id: "traffic",    cat: "software", featured: false, course: "025922", tech: ["Java", "Command", "Observer", "Iterator"], img: "assets/projects/traffic.jpg", invert: true, link: "https://github.com/kwuimi/urban-traffic-simulator" },
   { id: "rpg",        cat: "games",    featured: false, course: "025922", tech: ["Java", "State", "Command", "Observer", "Claude API"], art: "game", link: "" },
   { id: "lora",       cat: "embedded", featured: false, course: "030896", tech: ["C++", "PlatformIO", "LoRa", "Web server"], art: "signal", link: "" },

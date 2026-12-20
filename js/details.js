@@ -2,7 +2,7 @@
    about : le projet · learn : ce que j'ai appris · world : dans le monde réel */
 const DETAILS = {
   fr: {
-    labels: { open: "Découvrir le projet", about: "Le projet", learn: "Ce que j'ai appris", world: "Dans le monde réel", close: "Fermer" },
+    labels: { open: "Découvrir le projet", about: "Le projet", learn: "Ce que j'ai appris", world: "Dans le monde réel", close: "Fermer", play: "Télécharger le jeu (Windows)" },
     bingo: {
       about: "Jeu de plateforme 2D réalisé en équipe de deux avec Godot 4. Bingo traverse trois mondes (forêt enchantée, terres volcaniques, montagne glacée), récupère trois clés magiques et affronte le Gardien des glaces pour ouvrir la porte du destin.",
       learn: ["Concevoir un jeu complet : document de conception, plans de niveaux, ennemis et bonus (aimant, booster)", "Programmer en GDScript la physique du personnage, les collisions, les cœurs et les clés", "Travailler en équipe avec Git et livrer une version jouable pour Windows"],
@@ -46,7 +46,7 @@ const DETAILS = {
   },
 
   en: {
-    labels: { open: "Explore the project", about: "The project", learn: "What I learned", world: "In the real world", close: "Close" },
+    labels: { open: "Explore the project", about: "The project", learn: "What I learned", world: "In the real world", close: "Close", play: "Download the game (Windows)" },
     bingo: {
       about: "A 2D platformer built by a team of two with Godot 4. Bingo crosses three worlds (an enchanted forest, volcanic lands and an icy mountain), collects three magic keys and faces the Ice Guardian to open the door of destiny.",
       learn: ["Designing a complete game: design document, level plans, enemies and power-ups (magnet, booster)", "Programming character physics, collisions, hearts and keys in GDScript", "Working as a team with Git and shipping a playable Windows build"],
@@ -90,7 +90,7 @@ const DETAILS = {
   },
 
   es: {
-    labels: { open: "Descubrir el proyecto", about: "El proyecto", learn: "Lo que aprendí", world: "En el mundo real", close: "Cerrar" },
+    labels: { open: "Descubrir el proyecto", about: "El proyecto", learn: "Lo que aprendí", world: "En el mundo real", close: "Cerrar", play: "Descargar el juego (Windows)" },
     bingo: {
       about: "Juego de plataformas 2D creado en equipo de dos con Godot 4. Bingo recorre tres mundos (bosque encantado, tierras volcánicas y montaña helada), recoge tres llaves mágicas y se enfrenta al Guardián del hielo para abrir la puerta del destino.",
       learn: ["Diseñar un juego completo: documento de diseño, planos de niveles, enemigos y potenciadores (imán, impulso)", "Programar en GDScript la física del personaje, las colisiones, los corazones y las llaves", "Trabajar en equipo con Git y entregar una versión jugable para Windows"],
@@ -134,7 +134,7 @@ const DETAILS = {
   },
 
   zh: {
-    labels: { open: "了解项目", about: "项目简介", learn: "我的收获", world: "现实应用", close: "关闭" },
+    labels: { open: "了解项目", about: "项目简介", learn: "我的收获", world: "现实应用", close: "关闭", play: "下载游戏（Windows）" },
     bingo: {
       about: "两人团队使用 Godot 4 开发的 2D 平台跳跃游戏。Bingo 穿越三个世界（魔法森林、火山之地、冰雪高山），收集三把魔法钥匙，并击败冰之守卫，打开命运之门。",
       learn: ["完整地设计一款游戏：设计文档、关卡规划、敌人与道具（磁铁、加速器）", "用 GDScript 编写角色物理、碰撞、生命值与钥匙系统", "使用 Git 进行团队协作，并发布可在 Windows 上运行的版本"],
@@ -178,7 +178,7 @@ const DETAILS = {
   },
 
   ar: {
-    labels: { open: "اكتشف المشروع", about: "المشروع", learn: "ما تعلّمته", world: "في العالم الحقيقي", close: "إغلاق" },
+    labels: { open: "اكتشف المشروع", about: "المشروع", learn: "ما تعلّمته", world: "في العالم الحقيقي", close: "إغلاق", play: "تنزيل اللعبة (Windows)" },
     bingo: {
       about: "لعبة منصّات ثنائية الأبعاد طوّرناها في فريق من شخصين باستخدام Godot 4. يعبر «بينغو» ثلاثة عوالم (غابة مسحورة، أراضٍ بركانية، جبل جليدي)، ويجمع ثلاثة مفاتيح سحرية ويواجه حارس الجليد لفتح باب القدر.",
       learn: ["تصميم لعبة كاملة: وثيقة التصميم، ومخططات المستويات، والأعداء والمكافآت (المغناطيس والمعزِّز)", "برمجة فيزياء الشخصية والتصادمات والقلوب والمفاتيح بلغة GDScript", "العمل ضمن فريق باستخدام Git وتسليم نسخة قابلة للعب على Windows"],

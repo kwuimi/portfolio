@@ -77,8 +77,11 @@
         <h3>${esc(t("projects.items." + p.id + ".t"))}</h3>
         <p>${esc(t("projects.items." + p.id + ".d"))}</p>
         <ul class="chips">${p.tech.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
-        ${p.link ? `<a class="project__link" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(t("projects.view"))} →</a>`
-          : (detail(p.id) ? `<button class="project__link project__more" type="button" data-detail="${esc(p.id)}">${esc(dl("open"))} →</button>` : "")}
+        <div class="project__actions">
+          ${p.link ? `<a class="project__link" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(t("projects.view"))} →</a>` : ""}
+          ${p.play ? `<a class="project__link" href="${esc(p.play)}" target="_blank" rel="noopener">${esc(dl("play"))} ↓</a>` : ""}
+          ${detail(p.id) ? `<button class="project__link project__more" type="button" data-detail="${esc(p.id)}">${esc(dl("open"))} →</button>` : ""}
+        </div>
       </article>`;
     }).join("");
   }
@@ -109,6 +112,10 @@
         <h4>${esc(dl("world"))}</h4>
         <p>${esc(d.world)}</p>
         <ul class="chips">${p.tech.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+        <div class="project__actions">
+          ${p.link ? `<a class="project__link" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(t("projects.view"))} →</a>` : ""}
+          ${p.play ? `<a class="project__link" href="${esc(p.play)}" target="_blank" rel="noopener">${esc(dl("play"))} ↓</a>` : ""}
+        </div>
       </div>`;
     const close = document.getElementById("pdClose");
     close.setAttribute("aria-label", dl("close"));

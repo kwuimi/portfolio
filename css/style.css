@@ -214,6 +214,27 @@ html, body { overflow-x: clip; }
 .project .chips li { font-size: 12.5px; padding: 3px 9px; }
 .project__link { margin-top: 18px; font-size: 14px; color: var(--accent); font-weight: 600; }
 .project__link:hover { text-decoration: underline; }
+.project__more { align-self: flex-start; background: none; border: 0; padding: 0; font: inherit; font-size: 14px; font-weight: 600; color: var(--accent); cursor: pointer; }
+.no-scroll { overflow: hidden; }
+.pdialog { width: min(760px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); padding: 0; border: 1px solid var(--border); border-radius: 22px; background: var(--surface, #111); color: var(--text); overflow-y: auto; overscroll-behavior: contain; }
+.pdialog::backdrop { background: rgba(0, 0, 0, .7); backdrop-filter: blur(4px); }
+.pdialog[open] { animation: pd-in .25s ease; }
+@keyframes pd-in { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+.pdialog__close { position: sticky; top: 12px; float: inline-end; margin: 12px 12px -48px 0; z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: rgba(0,0,0,.55); color: #fff; font-size: 15px; cursor: pointer; }
+[dir="rtl"] .pdialog__close { margin: 12px 0 -48px 12px; }
+.pdialog__close:hover { border-color: var(--accent); }
+.pdialog__media { aspect-ratio: 16 / 7; overflow: hidden; background: var(--bg-alt); border-bottom: 1px solid var(--border); }
+.pdialog__media img, .pdialog__media svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pdialog__media.is-invert img { filter: invert(.92) hue-rotate(180deg); }
+.pdialog__content { padding: 26px 30px 30px; }
+.pdialog__content h3 { font-size: 1.5rem; margin: 10px 0 4px; }
+.pdialog__content h4 { font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 22px 0 8px; }
+.pdialog__content p { color: var(--muted); margin: 0; line-height: 1.65; }
+.pdialog__list { margin: 0; padding-inline-start: 20px; color: var(--muted); line-height: 1.65; }
+.pdialog__list li { margin-bottom: 6px; }
+.pdialog__content .chips { margin-top: 24px; }
+@media (max-width: 560px) { .pdialog__content { padding: 20px 20px 24px; } .pdialog__media { aspect-ratio: 16 / 9; } }
+@media (prefers-reduced-motion: reduce) { .pdialog[open] { animation: none; } }
 .project.is-hidden { display: none; }
 
 /* Parcours */

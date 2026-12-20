@@ -77,10 +77,58 @@
         <h3>${esc(t("projects.items." + p.id + ".t"))}</h3>
         <p>${esc(t("projects.items." + p.id + ".d"))}</p>
         <ul class="chips">${p.tech.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
-        ${p.link ? `<a class="project__link" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(t("projects.view"))} →</a>` : ""}
+        ${p.link ? `<a class="project__link" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(t("projects.view"))} →</a>`
+          : (detail(p.id) ? `<button class="project__link project__more" type="button" data-detail="${esc(p.id)}">${esc(dl("open"))} →</button>` : "")}
       </article>`;
     }).join("");
   }
+
+  /* Fiches détaillées (projets sans lien public) */
+  const detail = (id) => (DETAILS[lang] || DETAILS.fr)[id] || DETAILS.fr[id];
+  const dl = (k) => ((DETAILS[lang] || DETAILS.fr).labels || DETAILS.fr.labels)[k];
+  const dialog = document.getElementById("projectDialog");
+  let lastFocus = null;
+
+  function openDetail(id) {
+    const p = PROJECTS.find((x) => x.id === id), d = detail(id);
+    if (!p || !d) return;
+    document.getElementById("pdBody").innerHTML = `
+      <div class="pdialog__media${p.invert ? " is-invert" : ""}">
+        ${p.img ? `<img src="${esc(p.img)}" alt="">` : (ART[p.art] ? ART[p.art]() : "")}
+      </div>
+      <div class="pdialog__content">
+        <div class="project__top">
+          <span class="project__cat">${esc(t("projects.cats." + p.cat))}</span>
+          ${p.course ? `<span class="project__course">${esc(t("projects.course"))} ${esc(p.course)}</span>` : ""}
+        </div>
+        <h3 id="pdTitle">${esc(t("projects.items." + id + ".t"))}</h3>
+        <h4>${esc(dl("about"))}</h4>
+        <p>${esc(d.about)}</p>
+        <h4>${esc(dl("learn"))}</h4>
+        <ul class="pdialog__list">${d.learn.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+        <h4>${esc(dl("world"))}</h4>
+        <p>${esc(d.world)}</p>
+        <ul class="chips">${p.tech.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      </div>`;
+    const close = document.getElementById("pdClose");
+    close.setAttribute("aria-label", dl("close"));
+    close.title = dl("close");
+    lastFocus = document.activeElement;
+    dialog.showModal();
+    document.body.classList.add("no-scroll");
+    dialog.scrollTop = 0;
+  }
+
+  document.getElementById("projectsGrid").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-detail]");
+    if (b) openDetail(b.dataset.detail);
+  });
+  document.getElementById("pdClose").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener("close", () => {
+    document.body.classList.remove("no-scroll");
+    if (lastFocus) lastFocus.focus();
+  });
 
   function renderTimeline() {
     document.getElementById("timeline").innerHTML = JOURNEY.map((k) => `

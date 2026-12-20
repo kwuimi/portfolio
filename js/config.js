@@ -33,13 +33,13 @@ const PROJECTS = [
   { id: "ecommerce",  cat: "web",      featured: false, course: "030622", tech: ["Next.js", "React", "Django", "REST API"], art: "web", link: "https://github.com/kwuimi/ecommerce-microservices" },
   { id: "bingo",      cat: "games",    featured: true,  course: "029982", tech: ["Godot", "GDScript"], img: "assets/projects/bingo.jpg", link: "" },
   { id: "traffic",    cat: "software", featured: false, course: "025922", tech: ["Java", "Command", "Observer", "Iterator"], img: "assets/projects/traffic.jpg", invert: true, link: "https://github.com/kwuimi/urban-traffic-simulator" },
-  { id: "rpg",        cat: "games",    featured: false, course: "025922", tech: ["Java", "State", "Command", "Observer"], art: "game", link: "" },
+  { id: "rpg",        cat: "games",    featured: false, course: "025922", tech: ["Java", "State", "Command", "Observer", "Claude API"], art: "game", link: "" },
   { id: "lora",       cat: "embedded", featured: false, course: "030896", tech: ["C++", "PlatformIO", "LoRa", "Web server"], art: "signal", link: "" },
   { id: "incidents",  cat: "web",      featured: false, course: "025917", tech: ["PHP", "Laravel", "MySQL", "C#"], art: "dashboard", link: "" },
   { id: "netflix",    cat: "mobile",   featured: false, course: "025921", tech: ["Swift", "Xcode", "iOS"], art: "mobile", link: "" },
   { id: "library",    cat: "ai",       featured: false, course: "030874", tech: ["Python", "Jupyter", "Power BI"], art: "data", link: "" },
-  { id: "elements",   cat: "mobile",   featured: false, course: "025907", tech: ["Android", "Java", "Android Studio"], art: "periodic", link: "" },
-  { id: "sorting",    cat: "software", featured: false, course: "030894", tech: ["C#", ".NET", "Algorithms"], art: "bars", link: "" },
+  { id: "elements",   cat: "mobile",   featured: false, course: "025907", tech: ["Android", "Kotlin", "Android Studio"], art: "periodic", link: "" },
+  { id: "sorting",    cat: "software", featured: false, course: "030894", tech: ["C#", ".NET", "Algorithms", "Recursion"], art: "bars", link: "" },
 ];
 
 /* Parcours : sessions (le texte est dans i18n.js sous journey.items) */

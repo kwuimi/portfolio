@@ -29,6 +29,7 @@
       // Les textes peuvent contenir <strong> (écrits par nous, pas par des visiteurs).
       el.innerHTML = t(el.dataset.i18n);
     });
+    document.querySelectorAll("[data-i18n-alt]").forEach((el) => { el.alt = t(el.dataset.i18nAlt); });
     document.getElementById("langCurrent").textContent = lang.toUpperCase();
     document.querySelectorAll("#langMenu li").forEach((li) => li.setAttribute("aria-selected", li.dataset.lang === lang));
     renderSkills();
@@ -189,15 +190,6 @@
     root.classList.add("spot-on");
   }
 
-  /* Photo de profil : si assets/photos/profil.jpg existe, elle remplace les initiales */
-  const photo = new Image();
-  photo.onload = () => {
-    photo.alt = "Yann Kwuimi";
-    const box = document.querySelector(".portrait");
-    box.innerHTML = "";
-    box.appendChild(photo);
-  };
-  photo.src = "assets/photos/profil.jpg";
 
   document.getElementById("year").textContent = new Date().getFullYear();
   setupLinks();

@@ -22,6 +22,7 @@ const I18N = {
       p2: "Ce qui me motive, c'est d'apprendre vite et de livrer des solutions qui servent vraiment. Je poursuis des certifications <strong>IBM</strong> et <strong>Cisco</strong>, et je lance mon activité freelance pour accompagner entreprises et entrepreneurs dans leur virage numérique. En dehors du code, je vis pour le sport, la musique et les livres.",
       h1: "Football", h2: "Musique et chant", h3: "Lecture", h4: "Apprendre sans cesse",
     },
+    gallery: { title: "Au-delà du code", g1: "Le chant, ma grande passion", g2: "Candidat aux élections étudiantes de La Cité", g3: "Kayak et plein air", g4: "Une pause à Ottawa", g5: "Le style compte aussi", g6: "Toujours partant pour un nouveau défi" },
     skills: {
       title: "Compétences",
       sub: "Une base polyvalente construite projet après projet, du front-end jusqu'au matériel.",
@@ -93,6 +94,7 @@ const I18N = {
       p2: "What drives me is learning fast and shipping solutions that truly help. I'm working on <strong>IBM</strong> and <strong>Cisco</strong> certifications and launching my freelance business to help companies and entrepreneurs go digital. Away from the keyboard, I live for sports, music and books.",
       h1: "Soccer", h2: "Music and singing", h3: "Reading", h4: "Always learning",
     },
+    gallery: { title: "Beyond the code", g1: "Singing, my great passion", g2: "Running in the La Cité student elections", g3: "Kayaking and the outdoors", g4: "A break in Ottawa", g5: "Style matters too", g6: "Always up for a new challenge" },
     skills: {
       title: "Skills",
       sub: "A versatile foundation built project after project, from front-end to hardware.",
@@ -164,6 +166,7 @@ const I18N = {
       p2: "Me motiva aprender rápido y entregar soluciones que realmente ayuden. Estoy obteniendo certificaciones de <strong>IBM</strong> y <strong>Cisco</strong>, y lanzo mi actividad freelance para acompañar a empresas y emprendedores en su transformación digital. Fuera del código, vivo para el deporte, la música y los libros.",
       h1: "Fútbol", h2: "Música y canto", h3: "Lectura", h4: "Aprender siempre",
     },
+    gallery: { title: "Más allá del código", g1: "El canto, mi gran pasión", g2: "Candidato en las elecciones estudiantiles de La Cité", g3: "Kayak y aire libre", g4: "Una pausa en Ottawa", g5: "El estilo también cuenta", g6: "Siempre listo para un nuevo reto" },
     skills: {
       title: "Habilidades",
       sub: "Una base versátil construida proyecto tras proyecto, del front-end al hardware.",
@@ -235,6 +238,7 @@ const I18N = {
       p2: "快速学习、交付真正有价值的方案是我的动力。我正在考取 <strong>IBM</strong> 和 <strong>Cisco</strong> 认证，并开启自由职业，帮助企业和创业者实现数字化转型。工作之余，我热爱运动、音乐和阅读。",
       h1: "足球", h2: "音乐与唱歌", h3: "阅读", h4: "终身学习",
     },
+    gallery: { title: "代码之外", g1: "唱歌，我最大的热爱", g2: "参加 La Cité 学生会选举", g3: "皮划艇与户外", g4: "在渥太华小憩", g5: "风格也很重要", g6: "随时迎接新挑战" },
     skills: {
       title: "技能",
       sub: "通过一个又一个项目积累的全面基础，从前端到硬件。",
@@ -306,6 +310,7 @@ const I18N = {
       p2: "يحفّزني التعلّم السريع وتقديم حلول مفيدة فعلًا. أعمل حاليًا على شهادات <strong>IBM</strong> و<strong>Cisco</strong>، وأطلق نشاطي في العمل الحر لمرافقة الشركات ورواد الأعمال في تحوّلهم الرقمي. بعيدًا عن البرمجة، أعشق الرياضة والموسيقى والكتب.",
       h1: "كرة القدم", h2: "الموسيقى والغناء", h3: "القراءة", h4: "التعلّم المستمر",
     },
+    gallery: { title: "ما وراء الكود", g1: "الغناء، شغفي الكبير", g2: "مرشّح في الانتخابات الطلابية في لا سيتيه", g3: "التجديف والطبيعة", g4: "استراحة في أوتاوا", g5: "الأناقة مهمة أيضًا", g6: "مستعد دائمًا لتحدٍّ جديد" },
     skills: {
       title: "المهارات",
       sub: "أساس متنوع بنيته مشروعًا بعد مشروع، من الواجهة الأمامية حتى العتاد.",

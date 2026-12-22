@@ -10,7 +10,7 @@ const CONFIG = {
   phone: "+1 613-879-9170",      // vide = bouton caché
   // Clé Web3Forms (gratuite, sur web3forms.com) : les demandes du formulaire de devis arrivent alors directement par courriel.
   // Vide = le formulaire ouvre le logiciel de courriel du visiteur avec la demande déjà rédigée.
-  formKey: "",
+  formKey: "52d10884-facc-4aea-9e28-31cf55bb2a8b",
   defaultLang: "fr",
 };
 

@@ -8,6 +8,9 @@ const CONFIG = {
   linkedin: "https://www.linkedin.com/in/yannkwuimi/",
   github: "https://github.com/kwuimi",
   phone: "+1 613-879-9170",      // vide = bouton caché
+  // Clé Web3Forms (gratuite, sur web3forms.com) : les demandes du formulaire de devis arrivent alors directement par courriel.
+  // Vide = le formulaire ouvre le logiciel de courriel du visiteur avec la demande déjà rédigée.
+  formKey: "",
   defaultLang: "fr",
 };
 
